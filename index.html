@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>锣鼓经电子伴奏</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>锣鼓经电子伴奏</h1>
+    <nav class="tabs">
+      <a href="#scores" data-page="scores">锣鼓经谱子</a>
+      <a href="#live" data-page="live">实时伴奏</a>
+      <a href="#log" data-page="log">练习记录</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="page-scores" class="page"></section>
+    <section id="page-live" class="page"></section>
+    <section id="page-log" class="page"></section>
+  </main>
+
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>
